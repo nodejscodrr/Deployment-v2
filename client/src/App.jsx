@@ -3,7 +3,7 @@ import { useState } from "react";
 
 export default function App() {
 	const [items, setItems] = useState(null);
-	const baseURL = "http://localhost:7911";
+	const baseURL = "https://deployment-v2-f93l.onrender.com/";
 
 	useEffect(() => {
 		try {
